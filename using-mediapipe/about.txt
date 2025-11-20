@@ -1,0 +1,2 @@
+placed in Detector2 uses mediapipe-env
+Works in Raspberry Pi
